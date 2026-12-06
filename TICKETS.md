@@ -1,6 +1,6 @@
 # Hogmanay in the Gardens with Underworld — tickets
 
-Last checked **2026-12-05 16:24 UTC** (compared with 2026-12-04 15:59 UTC).  
+Last checked **2026-12-06 16:24 UTC** (compared with 2026-12-05 16:24 UTC).  
 Source: official box office feed. Book at https://edwinterfest.com/whats-on/hogmanay-in-the-gardens-with-underworld/performances  
 Prices are per ticket and include booking fees and the £1 charity donation.
 
@@ -8,7 +8,7 @@ Prices are per ticket and include booking fees and the £1 charity donation.
 
 | Tier | Price now | Regular | Status | Left |
 |---|---:|---:|---|---:|
-| Gardens | £79.00 | £79.00 | **On sale** | 15% |
+| Gardens | £79.00 | £79.00 | **On sale** | 14% |
 | Enclosure | £89.00 | £89.00 | Sold out | 0% |
 | Premium | £180.00 | £180.00 | Sold out | 0% |
 
@@ -16,6 +16,9 @@ Prices are per ticket and include booking fees and the £1 charity donation.
 
 | Checked | Tier | Status | Left |
 |---|---|---|---:|
+| 2026-12-06 16:24 UTC | Enclosure | Sold out | 0% |
+| 2026-12-06 16:24 UTC | Gardens | On sale | 14% |
+| 2026-12-06 16:24 UTC | Premium | Sold out | 0% |
 | 2026-12-05 16:24 UTC | Enclosure | Sold out | 0% |
 | 2026-12-05 16:24 UTC | Gardens | On sale | 15% |
 | 2026-12-05 16:24 UTC | Premium | Sold out | 0% |
@@ -73,9 +76,6 @@ Prices are per ticket and include booking fees and the £1 charity donation.
 | 2026-11-20 21:55 UTC | Enclosure | Sold out | 0% |
 | 2026-11-20 21:55 UTC | Gardens | On sale | 25% |
 | 2026-11-20 21:55 UTC | Premium | Sold out | 0% |
-| 2026-11-20 21:53 UTC | Enclosure | Sold out | 0% |
-| 2026-11-20 21:53 UTC | Gardens | On sale | 25% |
-| 2026-11-20 21:53 UTC | Premium | Sold out | 0% |
 
 ## Resale
 
