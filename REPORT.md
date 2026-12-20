@@ -1,123 +1,141 @@
 # Edinburgh Hogmanay hotel prices — 4★ and above
 
-Last checked **2026-12-19 13:18 UTC** (compared with 2026-12-18 13:58 UTC).  
+Last checked **2026-12-20 13:26 UTC** (compared with 2026-12-19 13:18 UTC).  
 Prices are the cheapest rate per night across booking sites, in GBP. Source: Xotelo / TripAdvisor rate feed.
 
 ## Alerts
 
-- PRICE DROP Hotel Indigo Princes Street [NYE 1 night (31 Dec)]: £491 → £135/night via Agoda.com
-- NOW UNDER £400 Hotel Indigo Princes Street (4★) [NYE 1 night (31 Dec)]: £135/night via Agoda.com
-- PRICE DROP Norton House Hotel & Spa (airport) [NYE 1 night (31 Dec)]: £270 → £250/night via Agoda.com
-- PRICE DROP Hotel Du Vin [NYE 1 night (31 Dec)]: £429 → £399/night via Booking.com
-- NOW UNDER £400 Hotel Du Vin (4★) [NYE 1 night (31 Dec)]: £399/night via Booking.com
-- PRICE DROP The Edinburgh Grand [NYE 1 night (31 Dec)]: £1050 → £900/night via Trip.com
-- PRICE DROP Hotel Indigo Princes Street [NYE 2 nights (30-31 Dec)]: £453 → £94/night via Agoda.com
-- NOW UNDER £400 Hotel Indigo Princes Street (4★) [NYE 2 nights (30-31 Dec)]: £94/night via Agoda.com
-- NOW AVAILABLE Ten Hill Place (4★) [NYE 2 nights (30-31 Dec)]: £319/night via Trip.com
-- PRICE DROP Old Town Chambers (Autograph Collection) [NYE 2 nights (30-31 Dec)]: £685 → £591/night via Trip.com
-- PRICE DROP The Edinburgh Grand [NYE 2 nights (30-31 Dec)]: £938 → £863/night via Trip.com
-- PRICE DROP Malmaison Edinburgh (Leith) [Hogmanay 3 nights (30 Dec-2 Jan)]: £197 → £187/night via Agoda.com
-- PRICE DROP The Hoxton Edinburgh [Hogmanay 3 nights (30 Dec-2 Jan)]: £281 → £248/night via Agoda.com
-- PRICE DROP Hotel Indigo (York Place) [Hogmanay 3 nights (30 Dec-2 Jan)]: £308 → £271/night via Vio.com
-- PRICE DROP Apex Grassmarket [Hogmanay 3 nights (30 Dec-2 Jan)]: £302 → £283/night via Agoda.com
-- PRICE DROP Hotel Du Vin [Hogmanay 3 nights (30 Dec-2 Jan)]: £353 → £335/night via Agoda.com
-- PRICE DROP Virgin Hotels Edinburgh [Hogmanay 3 nights (30 Dec-2 Jan)]: £527 → £465/night via Vio.com
-- PRICE DROP The Edinburgh Grand [Hogmanay 3 nights (30 Dec-2 Jan)]: £755 → £675/night via Trip.com
+- NOW AVAILABLE Delta Hotels Edinburgh (4★) [NYE 1 night (31 Dec)]: £303/night via Algotels
+- PRICE DROP House of Gods [NYE 1 night (31 Dec)]: £588 → £446/night via Trip.com
+- PRICE DROP Virgin Hotels Edinburgh [NYE 1 night (31 Dec)]: £659 → £543/night via Algotels
+- NOW AVAILABLE Leonardo Royal Hotel (4★) [NYE 1 night (31 Dec)]: £658/night via Prestigia.com
+- NOW AVAILABLE Sheraton Grand Hotel & Spa (5★) [NYE 1 night (31 Dec)]: £674/night via Expedia.com
+- PRICE DROP The Glasshouse (Autograph Collection) [NYE 1 night (31 Dec)]: £791 → £745/night via Prestigia.com
+- PRICE DROP Old Town Chambers (Autograph Collection) [NYE 1 night (31 Dec)]: £958 → £750/night via Expedia.com
+- PRICE DROP Delta Hotels Edinburgh [NYE 2 nights (30-31 Dec)]: £212 → £183/night via StayForLong
+- PRICE DROP Dakota Edinburgh [NYE 2 nights (30-31 Dec)]: £214 → £192/night via Booking.com
+- PRICE DROP Norton House Hotel & Spa (airport) [NYE 2 nights (30-31 Dec)]: £289 → £241/night via Hotels.com
+- PRICE DROP Ten Hill Place [NYE 2 nights (30-31 Dec)]: £319 → £270/night via StayForLong
+- PRICE DROP voco Royal Terrace [NYE 2 nights (30-31 Dec)]: £312 → £295/night via Algotels
+- PRICE DROP voco Haymarket [NYE 2 nights (30-31 Dec)]: £335 → £314/night via Prestigia.com
+- PRICE DROP Hotel Indigo (York Place) [NYE 2 nights (30-31 Dec)]: £376 → £356/night via StayForLong
+- PRICE DROP Leonardo Royal Hotel [NYE 2 nights (30-31 Dec)]: £389 → £357/night via Prestigia.com
+- PRICE DROP Kimpton Charlotte Square [NYE 2 nights (30-31 Dec)]: £417 → £371/night via StayForLong
+- NOW UNDER £400 Kimpton Charlotte Square (5★) [NYE 2 nights (30-31 Dec)]: £371/night via StayForLong
+- PRICE DROP House of Gods [NYE 2 nights (30-31 Dec)]: £518 → £400/night via Trip.com
+- NOW UNDER £400 House of Gods (5★) [NYE 2 nights (30-31 Dec)]: £400/night via Trip.com
+- PRICE DROP Sheraton Grand Hotel & Spa [NYE 2 nights (30-31 Dec)]: £1040 → £443/night via Prestigia.com
+- PRICE DROP Virgin Hotels Edinburgh [NYE 2 nights (30-31 Dec)]: £567 → £502/night via Algotels
+- PRICE DROP The Glasshouse (Autograph Collection) [NYE 2 nights (30-31 Dec)]: £629 → £589/night via Prestigia.com
+- PRICE DROP Dakota Edinburgh [Hogmanay 3 nights (30 Dec-2 Jan)]: £192 → £172/night via Booking.com
+- PRICE DROP Malmaison Edinburgh (Leith) [Hogmanay 3 nights (30 Dec-2 Jan)]: £187 → £173/night via Hotels.com
+- PRICE DROP Delta Hotels Edinburgh [Hogmanay 3 nights (30 Dec-2 Jan)]: £191 → £176/night via StayForLong
+- PRICE DROP Norton House Hotel & Spa (airport) [Hogmanay 3 nights (30 Dec-2 Jan)]: £257 → £202/night via Hotels.com
+- NOW AVAILABLE Ten Hill Place (4★) [Hogmanay 3 nights (30 Dec-2 Jan)]: £248/night via Vio.com
+- PRICE DROP voco Haymarket [Hogmanay 3 nights (30 Dec-2 Jan)]: £288 → £254/night via StayForLong
+- PRICE DROP voco Royal Terrace [Hogmanay 3 nights (30 Dec-2 Jan)]: £281 → £266/night via Algotels
+- PRICE DROP Kimpton Charlotte Square [Hogmanay 3 nights (30 Dec-2 Jan)]: £352 → £309/night via ZenHotels.com
+- PRICE DROP House of Gods [Hogmanay 3 nights (30 Dec-2 Jan)]: £438 → £331/night via Trip.com
+- NOW UNDER £400 House of Gods (5★) [Hogmanay 3 nights (30 Dec-2 Jan)]: £331/night via Trip.com
+- PRICE DROP Sheraton Grand Hotel & Spa [Hogmanay 3 nights (30 Dec-2 Jan)]: £442 → £361/night via StayForLong
+- NOW UNDER £400 Sheraton Grand Hotel & Spa (5★) [Hogmanay 3 nights (30 Dec-2 Jan)]: £361/night via StayForLong
+- NOW UNDER £400 The Bonham (4★) [Hogmanay 3 nights (30 Dec-2 Jan)]: £397/night via StayForLong
+- PRICE DROP Old Town Chambers (Autograph Collection) [Hogmanay 3 nights (30 Dec-2 Jan)]: £565 → £453/night via StayForLong
+- PRICE DROP W Edinburgh [Hogmanay 3 nights (30 Dec-2 Jan)]: £508 → £460/night via TiCATi.com
+- PRICE DROP The Glasshouse (Autograph Collection) [Hogmanay 3 nights (30 Dec-2 Jan)]: £533 → £476/night via Prestigia.com
 
 ## NYE 1 night (31 Dec): 2026-12-31 → 2027-01-01 (1 night)
 
 | # | Hotel | ★ | Per night | Total | Cheapest via | Change | Lowest seen |
 |---|---|---|---:|---:|---|---|---:|
-| 1 | Hotel Indigo Princes Street ⚠️ | 4 | £135 | £135 | Agoda.com | ▼ £356 (-73%) | £120 |
-| 2 | Norton House Hotel & Spa (airport) | 4 | £250 | £250 | Agoda.com | ▼ £20 (-7%) | £226 |
-| 3 | Malmaison Edinburgh (Leith) | 4 | £269 | £269 | Booking.com | ▼ £7 (-3%) | £269 |
-| 4 | Dakota Edinburgh | 4 | £281 | £281 | Booking.com | – | £191 |
-| 5 | Malmaison Edinburgh City | 4 | £386 | £386 | Booking.com | ▲ £29 (+8%) | £357 |
-| 6 | Hotel Du Vin | 4 | £399 | £399 | Booking.com | ▼ £30 (-7%) | £399 |
-| 7 | Courtyard by Marriott Edinburgh | 4 | £499 | £499 | Trip.com | – | £498 |
-| 8 | House of Gods | 5 | £588 | £588 | Trip.com | – | £350 |
-| 9 | W Edinburgh | 5 | £617 | £617 | Agoda.com | – | £617 |
-| 10 | Virgin Hotels Edinburgh | 5 | £659 | £659 | Booking.com | – | £570 |
-| 11 | The Glasshouse (Autograph Collection) | 5 | £791 | £791 | Trip.com | ▼ £29 (-4%) | £712 |
-| 12 | The Edinburgh Grand | 5 | £900 | £900 | Trip.com | ▼ £150 (-14%) | £900 |
-| 13 | Old Town Chambers (Autograph Collection) | 5 | £958 | £958 | Trip.com | ▲ £58 (+6%) | £900 |
+| 1 | Norton House Hotel & Spa (airport) | 4 | £257 | £257 | Hotels.com | ▲ £7 (+3%) | £226 |
+| 2 | Malmaison Edinburgh (Leith) | 4 | £269 | £269 | Booking.com | – | £269 |
+| 3 | Delta Hotels Edinburgh | 4 | £303 | £303 | Algotels | new | £247 |
+| 4 | Dakota Edinburgh | 4 | £365 | £365 | Booking.com | ▲ £84 (+30%) | £191 |
+| 5 | Malmaison Edinburgh City | 4 | £386 | £386 | Booking.com | – | £357 |
+| 6 | Hotel Du Vin | 4 | £387 | £387 | Hotels.com | ▼ £12 (-3%) | £387 |
+| 7 | House of Gods | 5 | £446 | £446 | Trip.com | ▼ £142 (-24%) | £350 |
+| 8 | Courtyard by Marriott Edinburgh | 4 | £499 | £499 | Expedia.com | – | £498 |
+| 9 | Virgin Hotels Edinburgh | 5 | £543 | £543 | Algotels | ▼ £116 (-18%) | £543 |
+| 10 | Leonardo Royal Hotel | 4 | £658 | £658 | Prestigia.com | new | £658 |
+| 11 | Sheraton Grand Hotel & Spa | 5 | £674 | £674 | Expedia.com | new | £486 |
+| 12 | W Edinburgh | 5 | £705 | £705 | WHotels.com | ▲ £88 (+14%) | £617 |
+| 13 | The Glasshouse (Autograph Collection) | 5 | £745 | £745 | Prestigia.com | ▼ £46 (-6%) | £712 |
+| 14 | Old Town Chambers (Autograph Collection) | 5 | £750 | £750 | Expedia.com | ▼ £208 (-22%) | £750 |
+| 15 | The Edinburgh Grand | 5 | £1107 | £1,107 | StayForLong | ▲ £207 (+23%) | £900 |
 
-**No rates (sold out or minimum-stay rule):** 100 Princes Street (5★), Gleneagles Townhouse (5★), InterContinental The George (5★), Kimpton Charlotte Square (5★), Radisson Collection Royal Mile (5★), Sheraton Grand Hotel & Spa (5★), The Balmoral (5★), The Caledonian (Curio by Hilton) (5★), The Roseate (5★), The Witchery (5★), Apex City of Edinburgh (4★), Apex Grassmarket (4★), Apex Waterloo Place (4★), Channings Hotel (4★), Delta Hotels Edinburgh (4★), DoubleTree by Hilton City Centre (4★), Edinburgh Marriott Holyrood (4★), Fraser Suites Edinburgh (4★), Hilton Edinburgh Carlton (4★), Hotel Indigo (York Place) (4★), Leonardo Royal Hotel (4★), Market Street Hotel (4★), Radisson Blu City Centre (4★), Ten Hill Place (4★), The Bonham (4★), The Howard (4★), The Hoxton Edinburgh (4★), The Raeburn (4★), The Royal Scots Club (4★), The Rutland (4★), The Scotsman Hotel (4★), Tigerlily (4★), voco Haymarket (4★), voco Royal Terrace (4★)
-
-⚠️ = under 40% of the median for this stay; likely a restricted room type (non-refundable, no window, etc.). Check before booking.
+**No rates (sold out or minimum-stay rule):** 100 Princes Street (5★), Gleneagles Townhouse (5★), InterContinental The George (5★), Kimpton Charlotte Square (5★), Radisson Collection Royal Mile (5★), The Balmoral (5★), The Caledonian (Curio by Hilton) (5★), The Roseate (5★), The Witchery (5★), Apex City of Edinburgh (4★), Apex Grassmarket (4★), Apex Waterloo Place (4★), Channings Hotel (4★), DoubleTree by Hilton City Centre (4★), Edinburgh Marriott Holyrood (4★), Fraser Suites Edinburgh (4★), Hilton Edinburgh Carlton (4★), Hotel Indigo (York Place) (4★), Hotel Indigo Princes Street (4★), Market Street Hotel (4★), Radisson Blu City Centre (4★), Ten Hill Place (4★), The Bonham (4★), The Howard (4★), The Hoxton Edinburgh (4★), The Raeburn (4★), The Royal Scots Club (4★), The Rutland (4★), The Scotsman Hotel (4★), Tigerlily (4★), voco Haymarket (4★), voco Royal Terrace (4★)
 
 ## NYE 2 nights (30-31 Dec): 2026-12-30 → 2027-01-01 (2 nights)
 
 | # | Hotel | ★ | Per night | Total | Cheapest via | Change | Lowest seen |
 |---|---|---|---:|---:|---|---|---:|
-| 1 | Hotel Indigo Princes Street ⚠️ | 4 | £94 | £188 | Agoda.com | ▼ £359 (-79%) | £88 |
-| 2 | Delta Hotels Edinburgh | 4 | £212 | £424 | Trip.com | – | £212 |
-| 3 | Dakota Edinburgh | 4 | £214 | £428 | Booking.com | ▼ £2 (-1%) | £162 |
-| 4 | Malmaison Edinburgh (Leith) | 4 | £221 | £442 | Agoda.com | ▼ £8 (-3%) | £210 |
-| 5 | Apex City of Edinburgh | 4 | £280 | £560 | Agoda.com | ▼ £3 (-1%) | £279 |
-| 6 | Norton House Hotel & Spa (airport) | 4 | £289 | £578 | Booking.com | ▲ £55 (+24%) | £207 |
-| 7 | voco Royal Terrace | 4 | £312 | £624 | Booking.com | – | £283 |
-| 8 | The Hoxton Edinburgh | 4 | £316 | £632 | Booking.com | ▼ £9 (-3%) | £234 |
-| 9 | Ten Hill Place | 4 | £319 | £638 | Trip.com | new | £142 |
-| 10 | Malmaison Edinburgh City | 4 | £322 | £644 | Agoda.com | ▲ £2 (+1%) | £320 |
-| 11 | voco Haymarket | 4 | £335 | £670 | Booking.com | – | £335 |
-| 12 | Apex Grassmarket | 4 | £349 | £698 | Agoda.com | ▼ £12 (-3%) | £291 |
-| 13 | The Bonham | 4 | £366 | £732 | Official Hotel | – | £366 |
-| 14 | Courtyard by Marriott Edinburgh | 4 | £367 | £734 | Trip.com | – | £367 |
-| 15 | Hotel Du Vin | 4 | £369 | £738 | Agoda.com | ▼ £9 (-2%) | £369 |
-| 16 | Fraser Suites Edinburgh | 4 | £371 | £742 | Agoda.com | ▲ £1 (+0%) | £328 |
-| 17 | Hotel Indigo (York Place) | 4 | £376 | £752 | Booking.com | ▲ £34 (+10%) | £306 |
+| 1 | Delta Hotels Edinburgh | 4 | £183 | £366 | StayForLong | ▼ £29 (-14%) | £183 |
+| 2 | Dakota Edinburgh | 4 | £192 | £384 | Booking.com | ▼ £22 (-10%) | £162 |
+| 3 | Malmaison Edinburgh (Leith) | 4 | £232 | £464 | Booking.com | ▲ £11 (+5%) | £210 |
+| 4 | Norton House Hotel & Spa (airport) | 4 | £241 | £482 | Hotels.com | ▼ £48 (-17%) | £207 |
+| 5 | Ten Hill Place | 4 | £270 | £540 | StayForLong | ▼ £49 (-15%) | £142 |
+| 6 | voco Royal Terrace | 4 | £295 | £590 | Algotels | ▼ £17 (-5%) | £283 |
+| 7 | Apex City of Edinburgh | 4 | £296 | £592 | Agoda.com | ▲ £16 (+6%) | £279 |
+| 8 | voco Haymarket | 4 | £314 | £628 | Prestigia.com | ▼ £21 (-6%) | £314 |
+| 9 | Malmaison Edinburgh City | 4 | £325 | £650 | Agoda.com | ▲ £3 (+1%) | £320 |
+| 10 | The Hoxton Edinburgh | 4 | £330 | £660 | Agoda.com | ▲ £14 (+4%) | £234 |
+| 11 | Apex Grassmarket | 4 | £340 | £680 | Agoda.com | ▼ £9 (-3%) | £291 |
+| 12 | Hotel Indigo (York Place) | 4 | £356 | £712 | StayForLong | ▼ £20 (-5%) | £306 |
+| 13 | Leonardo Royal Hotel | 4 | £357 | £714 | Prestigia.com | ▼ £32 (-8%) | £326 |
+| 14 | The Bonham | 4 | £366 | £732 | Official Hotel | – | £366 |
+| 15 | Courtyard by Marriott Edinburgh | 4 | £367 | £734 | Expedia.com | – | £367 |
+| 16 | Hotel Du Vin | 4 | £368 | £736 | Agoda.com | ▼ £1 (-0%) | £368 |
+| 17 | Kimpton Charlotte Square | 5 | £371 | £742 | StayForLong | ▼ £46 (-11%) | £371 |
 | 18 | DoubleTree by Hilton City Centre | 4 | £382 | £764 | Trip.com | – | £373 |
-| 19 | Leonardo Royal Hotel | 4 | £389 | £778 | Booking.com | – | £326 |
-| 20 | Kimpton Charlotte Square | 5 | £417 | £834 | Booking.com | – | £395 |
-| 21 | Hilton Edinburgh Carlton | 4 | £451 | £902 | Booking.com | ▲ £66 (+17%) | £327 |
-| 22 | House of Gods | 5 | £518 | £1,036 | Trip.com | – | £295 |
-| 23 | InterContinental The George | 5 | £538 | £1,076 | Booking.com | – | £477 |
-| 24 | Radisson Blu City Centre | 4 | £545 | £1,090 | Booking.com | – | £541 |
-| 25 | W Edinburgh | 5 | £550 | £1,100 | Agoda.com | – | £530 |
-| 26 | Virgin Hotels Edinburgh | 5 | £567 | £1,134 | Trip.com | – | £509 |
-| 27 | Old Town Chambers (Autograph Collection) | 5 | £591 | £1,182 | Trip.com | ▼ £94 (-14%) | £591 |
-| 28 | The Glasshouse (Autograph Collection) | 5 | £629 | £1,258 | Trip.com | ▼ £29 (-4%) | £589 |
-| 29 | Apex Waterloo Place | 4 | £642 | £1,284 | Vio.com | ▲ £311 (+94%) | £295 |
-| 30 | The Edinburgh Grand | 5 | £863 | £1,726 | Trip.com | ▼ £75 (-8%) | £754 |
-| 31 | Sheraton Grand Hotel & Spa | 5 | £1040 | £2,080 | Sheraton.com | – | £439 |
+| 19 | Fraser Suites Edinburgh | 4 | £387 | £774 | Algotels | ▲ £16 (+4%) | £328 |
+| 20 | House of Gods | 5 | £400 | £800 | Trip.com | ▼ £118 (-23%) | £295 |
+| 21 | Sheraton Grand Hotel & Spa | 5 | £443 | £886 | Prestigia.com | ▼ £597 (-57%) | £439 |
+| 22 | Hilton Edinburgh Carlton | 4 | £450 | £900 | Hotels.com | ▼ £1 (-0%) | £327 |
+| 23 | Virgin Hotels Edinburgh | 5 | £502 | £1,004 | Algotels | ▼ £65 (-11%) | £502 |
+| 24 | W Edinburgh | 5 | £523 | £1,046 | TiCATi.com | ▼ £27 (-5%) | £523 |
+| 25 | InterContinental The George | 5 | £538 | £1,076 | Expedia.com | – | £477 |
+| 26 | Radisson Blu City Centre | 4 | £545 | £1,090 | Hotels.com | – | £541 |
+| 27 | Old Town Chambers (Autograph Collection) | 5 | £577 | £1,154 | StayForLong | ▼ £14 (-2%) | £577 |
+| 28 | The Glasshouse (Autograph Collection) | 5 | £589 | £1,178 | Prestigia.com | ▼ £40 (-6%) | £589 |
+| 29 | Apex Waterloo Place | 4 | £714 | £1,428 | StayForLong | ▲ £72 (+11%) | £295 |
+| 30 | The Edinburgh Grand | 5 | £863 | £1,726 | Trip.com | – | £754 |
 
-**No rates (sold out or minimum-stay rule):** 100 Princes Street (5★), Gleneagles Townhouse (5★), Radisson Collection Royal Mile (5★), The Balmoral (5★), The Caledonian (Curio by Hilton) (5★), The Roseate (5★), The Witchery (5★), Channings Hotel (4★), Edinburgh Marriott Holyrood (4★), Market Street Hotel (4★), The Howard (4★), The Raeburn (4★), The Royal Scots Club (4★), The Rutland (4★), The Scotsman Hotel (4★), Tigerlily (4★)
-
-⚠️ = under 40% of the median for this stay; likely a restricted room type (non-refundable, no window, etc.). Check before booking.
+**No rates (sold out or minimum-stay rule):** 100 Princes Street (5★), Gleneagles Townhouse (5★), Radisson Collection Royal Mile (5★), The Balmoral (5★), The Caledonian (Curio by Hilton) (5★), The Roseate (5★), The Witchery (5★), Channings Hotel (4★), Edinburgh Marriott Holyrood (4★), Hotel Indigo Princes Street (4★), Market Street Hotel (4★), The Howard (4★), The Raeburn (4★), The Royal Scots Club (4★), The Rutland (4★), The Scotsman Hotel (4★), Tigerlily (4★)
 
 ## Hogmanay 3 nights (30 Dec-2 Jan): 2026-12-30 → 2027-01-02 (3 nights)
 
 | # | Hotel | ★ | Per night | Total | Cheapest via | Change | Lowest seen |
 |---|---|---|---:|---:|---|---|---:|
-| 1 | Malmaison Edinburgh (Leith) | 4 | £187 | £561 | Agoda.com | ▼ £10 (-5%) | £187 |
-| 2 | Delta Hotels Edinburgh | 4 | £191 | £573 | Trip.com | – | £191 |
-| 3 | Dakota Edinburgh | 4 | £192 | £576 | Booking.com | ▼ £1 (-1%) | £141 |
-| 4 | The Hoxton Edinburgh | 4 | £248 | £744 | Agoda.com | ▼ £33 (-12%) | £220 |
-| 5 | Norton House Hotel & Spa (airport) | 4 | £257 | £771 | Agoda.com | ▲ £47 (+22%) | £194 |
-| 6 | Apex City of Edinburgh | 4 | £263 | £789 | Agoda.com | ▲ £1 (+0%) | £262 |
-| 7 | Hotel Indigo (York Place) | 4 | £271 | £813 | Vio.com | ▼ £37 (-12%) | £262 |
-| 8 | voco Royal Terrace | 4 | £281 | £843 | Booking.com | – | £254 |
-| 9 | Apex Grassmarket | 4 | £283 | £849 | Agoda.com | ▼ £19 (-6%) | £255 |
-| 10 | Malmaison Edinburgh City | 4 | £285 | £855 | Agoda.com | ▲ £1 (+0%) | £284 |
-| 11 | voco Haymarket | 4 | £288 | £864 | Booking.com | ▼ £1 (-0%) | £288 |
-| 12 | Courtyard by Marriott Edinburgh | 4 | £296 | £888 | Trip.com | – | £296 |
-| 13 | Leonardo Royal Hotel | 4 | £307 | £921 | Vio.com | ▲ £1 (+0%) | £278 |
-| 14 | Fraser Suites Edinburgh | 4 | £313 | £939 | Vio.com | ▲ £1 (+0%) | £291 |
-| 15 | Hotel Du Vin | 4 | £335 | £1,005 | Agoda.com | ▼ £18 (-5%) | £335 |
-| 16 | DoubleTree by Hilton City Centre | 4 | £345 | £1,035 | Trip.com | ▼ £1 (-0%) | £334 |
-| 17 | Kimpton Charlotte Square | 5 | £352 | £1,056 | Booking.com | – | £352 |
-| 18 | Hilton Edinburgh Carlton | 4 | £369 | £1,107 | Booking.com | ▲ £42 (+13%) | £305 |
-| 19 | The Bonham | 4 | £414 | £1,242 | Booking.com | – | £351 |
-| 20 | Apex Waterloo Place | 4 | £427 | £1,281 | Agoda.com | ▲ £126 (+42%) | £286 |
-| 21 | House of Gods | 5 | £438 | £1,314 | Trip.com | – | £280 |
-| 22 | Sheraton Grand Hotel & Spa | 5 | £442 | £1,326 | Trip.com | – | £387 |
-| 23 | InterContinental The George | 5 | £445 | £1,335 | Booking.com | – | £423 |
-| 24 | Radisson Blu City Centre | 4 | £462 | £1,386 | Booking.com | ▼ £15 (-3%) | £460 |
-| 25 | Virgin Hotels Edinburgh | 5 | £465 | £1,395 | Vio.com | ▼ £62 (-12%) | £465 |
-| 26 | W Edinburgh | 5 | £508 | £1,524 | Agoda.com | – | £457 |
-| 27 | The Glasshouse (Autograph Collection) | 5 | £533 | £1,599 | Agoda.com | ▼ £26 (-5%) | £485 |
-| 28 | Old Town Chambers (Autograph Collection) | 5 | £565 | £1,695 | Trip.com | ▲ £12 (+2%) | £538 |
-| 29 | The Edinburgh Grand | 5 | £675 | £2,025 | Trip.com | ▼ £80 (-11%) | £603 |
+| 1 | Dakota Edinburgh | 4 | £172 | £516 | Booking.com | ▼ £20 (-10%) | £141 |
+| 2 | Malmaison Edinburgh (Leith) | 4 | £173 | £519 | Hotels.com | ▼ £14 (-7%) | £173 |
+| 3 | Delta Hotels Edinburgh | 4 | £176 | £528 | StayForLong | ▼ £15 (-8%) | £176 |
+| 4 | Norton House Hotel & Spa (airport) | 4 | £202 | £606 | Hotels.com | ▼ £55 (-21%) | £194 |
+| 5 | Ten Hill Place | 4 | £248 | £744 | Vio.com | new | £142 |
+| 6 | voco Haymarket | 4 | £254 | £762 | StayForLong | ▼ £34 (-12%) | £254 |
+| 7 | voco Royal Terrace | 4 | £266 | £798 | Algotels | ▼ £15 (-5%) | £254 |
+| 8 | Apex City of Edinburgh | 4 | £273 | £819 | Agoda.com | ▲ £10 (+4%) | £262 |
+| 9 | Malmaison Edinburgh City | 4 | £287 | £861 | StayForLong | ▲ £2 (+1%) | £284 |
+| 10 | The Hoxton Edinburgh | 4 | £288 | £864 | Booking.com | ▲ £40 (+16%) | £220 |
+| 11 | Courtyard by Marriott Edinburgh | 4 | £296 | £888 | Expedia.com | – | £296 |
+| 12 | Kimpton Charlotte Square | 5 | £309 | £927 | ZenHotels.com | ▼ £43 (-12%) | £309 |
+| 13 | Hotel Indigo (York Place) | 4 | £310 | £930 | StayForLong | ▲ £39 (+14%) | £262 |
+| 14 | Leonardo Royal Hotel | 4 | £310 | £930 | Prestigia.com | ▲ £3 (+1%) | £278 |
+| 15 | Hotel Du Vin | 4 | £329 | £987 | Hotels.com | ▼ £6 (-2%) | £329 |
+| 16 | House of Gods | 5 | £331 | £993 | Trip.com | ▼ £107 (-24%) | £280 |
+| 17 | Fraser Suites Edinburgh | 4 | £345 | £1,035 | StayForLong | ▲ £32 (+10%) | £291 |
+| 18 | DoubleTree by Hilton City Centre | 4 | £347 | £1,041 | Trip.com | ▲ £2 (+1%) | £334 |
+| 19 | Sheraton Grand Hotel & Spa | 5 | £361 | £1,083 | StayForLong | ▼ £81 (-18%) | £361 |
+| 20 | Hilton Edinburgh Carlton | 4 | £368 | £1,104 | Booking.com | ▼ £1 (-0%) | £305 |
+| 21 | The Bonham | 4 | £397 | £1,191 | StayForLong | ▼ £17 (-4%) | £351 |
+| 22 | InterContinental The George | 5 | £445 | £1,335 | Expedia.com | – | £423 |
+| 23 | Old Town Chambers (Autograph Collection) | 5 | £453 | £1,359 | StayForLong | ▼ £112 (-20%) | £453 |
+| 24 | W Edinburgh | 5 | £460 | £1,380 | TiCATi.com | ▼ £48 (-9%) | £457 |
+| 25 | Radisson Blu City Centre | 4 | £462 | £1,386 | Expedia.com | – | £460 |
+| 26 | Virgin Hotels Edinburgh | 5 | £468 | £1,404 | Algotels | ▲ £3 (+1%) | £465 |
+| 27 | The Glasshouse (Autograph Collection) | 5 | £476 | £1,428 | Prestigia.com | ▼ £57 (-11%) | £476 |
+| 28 | Apex Waterloo Place | 4 | £682 | £2,046 | StayForLong | ▲ £255 (+60%) | £286 |
+| 29 | Apex Grassmarket | 4 | £693 | £2,079 | StayForLong | ▲ £410 (+145%) | £255 |
+| 30 | The Edinburgh Grand | 5 | £750 | £2,250 | Expedia.com | ▲ £75 (+11%) | £603 |
 
-**No rates (sold out or minimum-stay rule):** 100 Princes Street (5★), Gleneagles Townhouse (5★), Radisson Collection Royal Mile (5★), The Balmoral (5★), The Caledonian (Curio by Hilton) (5★), The Roseate (5★), The Witchery (5★), Channings Hotel (4★), Edinburgh Marriott Holyrood (4★), Hotel Indigo Princes Street (4★), Market Street Hotel (4★), Ten Hill Place (4★), The Howard (4★), The Raeburn (4★), The Royal Scots Club (4★), The Rutland (4★), The Scotsman Hotel (4★), Tigerlily (4★)
+**No rates (sold out or minimum-stay rule):** 100 Princes Street (5★), Gleneagles Townhouse (5★), Radisson Collection Royal Mile (5★), The Balmoral (5★), The Caledonian (Curio by Hilton) (5★), The Roseate (5★), The Witchery (5★), Channings Hotel (4★), Edinburgh Marriott Holyrood (4★), Hotel Indigo Princes Street (4★), Market Street Hotel (4★), The Howard (4★), The Raeburn (4★), The Royal Scots Club (4★), The Rutland (4★), The Scotsman Hotel (4★), Tigerlily (4★)
